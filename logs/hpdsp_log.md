@@ -33881,3 +33881,20 @@ January 2027
 
 February 2027
 -- ยังไม่เปิดจอง --
+- `2026-12-16 18:01 UTC` checked 3 target/month combo(s): Room (planCd 00423872 / roomTypeCd 0099552) 2026-12: open, 1 bookable date(s); Room (planCd 00423872 / roomTypeCd 0099552) 2027-01: open, 0 bookable date(s); Room (planCd 00423872 / roomTypeCd 0099552) 2027-02: open, 0 bookable date(s)
+- `2026-12-16 18:01 UTC` 📅 booking window just opened: Room (planCd 00423872 / roomTypeCd 0099552) 2027-01
+- `2026-12-16 18:01 UTC` 📅 booking window just opened: Room (planCd 00423872 / roomTypeCd 0099552) 2027-02
+- `2026-12-16 18:01 UTC` posted report:
+*** hpdsp (17/12/26 01:01:29) ***
+Book: https://www.hpdsp.net/tominoko/en/hw/hwp3200/hww3101init.do?stayYear=&stayMonth=&stayDay=&roomCount=1&dateUndecided=1&adultNum=2&roomCrack=200000&yadNo=310563&screenId=HWW3101&planListNumPlan=5_2_0&planCd=00423872&roomTypeCd=0099552
+
+เปลี่ยนแปลงจากรอบก่อน:
+2026-12-24: ว่างใหม่ 1 ห้อง 🎉
+
+December 2026
+วันที่ 24 ว่าง 1 ห้อง (¥30,800)
+รวมทั้งหมด 1 ห้อง
+
+January 2027
+
+February 2027
