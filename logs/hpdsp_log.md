@@ -34129,3 +34129,13 @@ December 2026
 January 2027
 
 February 2027
+- `2026-12-17 15:01 UTC` checked 3 target/month combo(s): Room (planCd 00423872 / roomTypeCd 0099552) 2026-12: open, 0 bookable date(s); Room (planCd 00423872 / roomTypeCd 0099552) 2027-01: open, 0 bookable date(s); Room (planCd 00423872 / roomTypeCd 0099552) 2027-02: open, 0 bookable date(s)
+- `2026-12-17 15:01 UTC` posted report:
+*** hpdsp (17/12/26 22:01:41) ***
+Book: https://www.hpdsp.net/tominoko/en/hw/hwp3200/hww3101init.do?stayYear=&stayMonth=&stayDay=&roomCount=1&dateUndecided=1&adultNum=2&roomCrack=200000&yadNo=310563&screenId=HWW3101&planListNumPlan=5_2_0&planCd=00423872&roomTypeCd=0099552
+
+December 2026
+
+January 2027
+
+February 2027
