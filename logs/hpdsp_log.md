@@ -35913,3 +35913,19 @@ January 2027
 รวมทั้งหมด 2 ห้อง
 
 February 2027
+- `2026-12-23 03:01 UTC` checked 3 target/month combo(s): Room (planCd 00423872 / roomTypeCd 0099552) 2026-12: looked closed twice, kept last-known data; Room (planCd 00423872 / roomTypeCd 0099552) 2027-01: looked closed twice, kept last-known data; Room (planCd 00423872 / roomTypeCd 0099552) 2027-02: looked closed twice, kept last-known data
+- `2026-12-23 03:01 UTC` posted report:
+*** hpdsp (23/12/26 10:01:32) ***
+Book: https://www.hpdsp.net/tominoko/en/hw/hwp3200/hww3101init.do?stayYear=&stayMonth=&stayDay=&roomCount=1&dateUndecided=1&adultNum=2&roomCrack=200000&yadNo=310563&screenId=HWW3101&planListNumPlan=5_2_0&planCd=00423872&roomTypeCd=0099552
+
+December 2026
+วันที่ 23 ว่าง 1 ห้อง (?)
+วันที่ 31 ว่าง 1 ห้อง (?)
+รวมทั้งหมด 2 ห้อง
+
+January 2027
+วันที่ 7 ว่าง 1 ห้อง (?)
+วันที่ 8 ว่าง 1 ห้อง (?)
+รวมทั้งหมด 2 ห้อง
+
+February 2027
