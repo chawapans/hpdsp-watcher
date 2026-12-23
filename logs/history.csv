@@ -79041,3 +79041,11 @@ checked_at,target_label,date,status,price,remaining
 24/12/26 05:01:32,Room (planCd 00423872 / roomTypeCd 0099552),2027-02-26,sold_out,30800,0
 24/12/26 05:01:32,Room (planCd 00423872 / roomTypeCd 0099552),2027-02-27,sold_out,35200,0
 24/12/26 05:01:32,Room (planCd 00423872 / roomTypeCd 0099552),2027-02-28,sold_out,30800,0
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-24,available,30800,1
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-25,sold_out,30800,0
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-26,sold_out,39600,0
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-27,sold_out,39600,0
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-28,sold_out,39600,0
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-29,sold_out,39600,0
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-30,sold_out,39600,0
+24/12/26 06:01:31,Room (planCd 00423872 / roomTypeCd 0099552),2026-12-31,sold_out,46200,0
